@@ -7,7 +7,8 @@ I like building complete systems end-to-end. My graduation project runs all the 
 🔎 Currently looking for software engineering & AI opportunities.
 
 [![Email](https://img.shields.io/badge/Email-fatmaazazmah%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:fatmaazazmah@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fatima%20Azazmah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatma-azazmah-5b1799422/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fatima%20Azazmah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatima-azazmah/)
+[![CV](https://img.shields.io/badge/CV-PDF-4B5563?logo=adobeacrobatreader&logoColor=white)](Fatima_Azazmah_CV.pdf)
 
 ---
 
@@ -65,4 +66,4 @@ An **AI-powered tangible educational toy** for children aged 4–9: a physical p
 
 ---
 
-💬 Always happy to talk about applied AI, speech tech, and building products that work in the real world — reach me by [email](mailto:fatmaazazmah@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/fatma-azazmah-5b1799422/).
+💬 Always happy to talk about applied AI, speech tech, and building products that work in the real world — reach me by [email](mailto:fatmaazazmah@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/fatima-azazmah/). My [CV is here](Fatima_Azazmah_CV.pdf).
