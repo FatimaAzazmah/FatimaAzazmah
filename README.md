@@ -4,7 +4,7 @@
 
 I like building complete systems end-to-end. My graduation project runs all the way from reed switches and RFID tags on a Raspberry Pi, through a cascaded AI voice pipeline (Whisper → Gemini → ElevenLabs), up to a Flutter parent app and a shared cloud database. Most of my work sits where **AI meets the real world** — speech, language, and physical interaction.
 
-🔎 Currently looking for software engineering & AI opportunities.
+🔎 Currently looking for a junior QA / software testing role in Ramallah.
 
 [![Email](https://img.shields.io/badge/Email-fatmaazazmah%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:fatmaazazmah@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fatima%20Azazmah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatima-azazmah/)
